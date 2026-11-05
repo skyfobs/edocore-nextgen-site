@@ -84,12 +84,21 @@ export default function Header() {
       <nav className="max-w-7xl mx-auto px-6 py-3 relative">
         <div className="flex items-center justify-between">
           <Link href="/" className="flex-shrink-0">
+<<<<<<< HEAD
             <Image
               src="/educore-logo.png"
               alt="Educore NextGen Logo"
               width={220}
               height={77}
               className="h-14 w-auto object-contain"
+=======
+            <Image 
+              src="/educore-logo.png" 
+              alt="Educore NextGen Logo" 
+              width={320} 
+              height={112}
+              className="h-28 w-auto object-contain"
+>>>>>>> origin/main
               priority
               unoptimized
             />
