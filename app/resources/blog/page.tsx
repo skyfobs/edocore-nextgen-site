@@ -18,7 +18,7 @@ export default function BlogPage() {
   return (
     <div className="py-16">
       <div className="container mx-auto px-4">
-        <h1 className="text-5xl font-bold text-center mb-8 text-[#003366]">
+        <h1 className="text-5xl font-bold text-center mb-8 text-[#4F46E5]">
           Blog
         </h1>
         
@@ -42,7 +42,7 @@ export default function BlogPage() {
             </div>
             <div className="p-6">
               <div className="text-sm text-gray-500 mb-2">{getMonthYear(0)}</div>
-              <h2 className="text-2xl font-bold mb-3 text-[#003366]">
+              <h2 className="text-2xl font-bold mb-3 text-[#4F46E5]">
                 How AI Consultancy Skills Are Reshaping the Modern Workplace
               </h2>
               <p className="text-gray-700 mb-4">
@@ -50,7 +50,7 @@ export default function BlogPage() {
               </p>
               <Link
                 href="#"
-                className="text-[#003366] font-semibold hover:underline inline-flex items-center"
+                className="text-[#4F46E5] font-semibold hover:underline inline-flex items-center"
               >
                 Read More →
               </Link>
@@ -70,7 +70,7 @@ export default function BlogPage() {
             </div>
             <div className="p-6">
               <div className="text-sm text-gray-500 mb-2">{getMonthYear(1)}</div>
-              <h2 className="text-2xl font-bold mb-3 text-[#003366]">
+              <h2 className="text-2xl font-bold mb-3 text-[#4F46E5]">
                 Why Every Enterprise Needs a Cloud Consultant in 2026
               </h2>
               <p className="text-gray-700 mb-4">
@@ -78,7 +78,7 @@ export default function BlogPage() {
               </p>
               <Link
                 href="#"
-                className="text-[#003366] font-semibold hover:underline inline-flex items-center"
+                className="text-[#4F46E5] font-semibold hover:underline inline-flex items-center"
               >
                 Read More →
               </Link>
@@ -98,7 +98,7 @@ export default function BlogPage() {
             </div>
             <div className="p-6">
               <div className="text-sm text-gray-500 mb-2">{getMonthYear(2)}</div>
-              <h2 className="text-2xl font-bold mb-3 text-[#003366]">
+              <h2 className="text-2xl font-bold mb-3 text-[#4F46E5]">
                 The Finance Skills Gap: Why Managers Need More Than Spreadsheets
               </h2>
               <p className="text-gray-700 mb-4">
@@ -106,7 +106,7 @@ export default function BlogPage() {
               </p>
               <Link
                 href="#"
-                className="text-[#003366] font-semibold hover:underline inline-flex items-center"
+                className="text-[#4F46E5] font-semibold hover:underline inline-flex items-center"
               >
                 Read More →
               </Link>
@@ -126,7 +126,7 @@ export default function BlogPage() {
             </div>
             <div className="p-6">
               <div className="text-sm text-gray-500 mb-2">{getMonthYear(3)}</div>
-              <h2 className="text-2xl font-bold mb-3 text-[#003366]">
+              <h2 className="text-2xl font-bold mb-3 text-[#4F46E5]">
                 Workplace Safety Is Not Optional: What Every Organisation Must Know
               </h2>
               <p className="text-gray-700 mb-4">
@@ -134,7 +134,7 @@ export default function BlogPage() {
               </p>
               <Link
                 href="#"
-                className="text-[#003366] font-semibold hover:underline inline-flex items-center"
+                className="text-[#4F46E5] font-semibold hover:underline inline-flex items-center"
               >
                 Read More →
               </Link>
@@ -154,7 +154,7 @@ export default function BlogPage() {
             </div>
             <div className="p-6">
               <div className="text-sm text-gray-500 mb-2">{getMonthYear(4)}</div>
-              <h2 className="text-2xl font-bold mb-3 text-[#003366]">
+              <h2 className="text-2xl font-bold mb-3 text-[#4F46E5]">
                 German: The Language of Business, Engineering, and Opportunity
               </h2>
               <p className="text-gray-700 mb-4">
@@ -162,7 +162,7 @@ export default function BlogPage() {
               </p>
               <Link
                 href="#"
-                className="text-[#003366] font-semibold hover:underline inline-flex items-center"
+                className="text-[#4F46E5] font-semibold hover:underline inline-flex items-center"
               >
                 Read More →
               </Link>
@@ -182,7 +182,7 @@ export default function BlogPage() {
             </div>
             <div className="p-6">
               <div className="text-sm text-gray-500 mb-2">{getMonthYear(5)}</div>
-              <h2 className="text-2xl font-bold mb-3 text-[#003366]">
+              <h2 className="text-2xl font-bold mb-3 text-[#4F46E5]">
                 From Canva to Cinema: Why Multimedia Skills Are a Career Multiplier
               </h2>
               <p className="text-gray-700 mb-4">
@@ -190,7 +190,7 @@ export default function BlogPage() {
               </p>
               <Link
                 href="#"
-                className="text-[#003366] font-semibold hover:underline inline-flex items-center"
+                className="text-[#4F46E5] font-semibold hover:underline inline-flex items-center"
               >
                 Read More →
               </Link>

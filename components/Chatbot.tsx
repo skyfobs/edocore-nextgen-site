@@ -253,7 +253,7 @@ export default function Chatbot() {
       {!isOpen && (
         <button
           onClick={() => setIsOpen(true)}
-          className="fixed bottom-6 right-6 bg-[#003366] text-white p-4 rounded-full shadow-2xl hover:bg-[#004488] transition-all duration-300 z-50 flex items-center justify-center group"
+          className="fixed bottom-6 right-6 bg-[#4F46E5] text-white p-4 rounded-full shadow-2xl hover:bg-[#4338CA] transition-all duration-300 z-50 flex items-center justify-center group"
           aria-label="Open chat"
         >
           <svg className="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -269,7 +269,7 @@ export default function Chatbot() {
       {isOpen && (
         <div className="fixed bottom-6 right-6 w-96 h-[600px] bg-white rounded-2xl shadow-2xl z-50 flex flex-col border-2 border-gray-200 overflow-hidden">
           {/* Chat Header */}
-          <div className="bg-gradient-to-r from-[#003366] to-[#004488] text-white p-4 flex items-center justify-between rounded-t-2xl">
+          <div className="bg-gradient-to-r from-[#4F46E5] to-[#4338CA] text-white p-4 flex items-center justify-between rounded-t-2xl">
             <div className="flex items-center space-x-3">
               <div className="w-10 h-10 bg-white rounded-full flex items-center justify-center">
                 <span className="text-2xl">🎓</span>
@@ -294,7 +294,7 @@ export default function Chatbot() {
           <div className="flex-1 overflow-y-auto p-4 space-y-4 bg-gray-50">
             {messages.map((message) => (
               <div key={message.id} className={`flex ${message.isBot ? 'justify-start' : 'justify-end'}`}>
-                <div className={`max-w-[80%] ${message.isBot ? 'bg-white border border-gray-200' : 'bg-[#003366] text-white'} rounded-2xl px-4 py-3 shadow-sm`}>
+                <div className={`max-w-[80%] ${message.isBot ? 'bg-white border border-gray-200' : 'bg-[#4F46E5] text-white'} rounded-2xl px-4 py-3 shadow-sm`}>
                   <p className="text-sm whitespace-pre-wrap">{message.text}</p>
                   
                   {message.options && (
@@ -304,7 +304,7 @@ export default function Chatbot() {
                           key={index}
                           onClick={() => handleOptionClick(option)}
                           disabled={isSubmitting}
-                          className="w-full text-left px-3 py-2 bg-gray-100 hover:bg-[#003366] hover:text-white rounded-lg transition-colors text-sm font-medium disabled:opacity-50"
+                          className="w-full text-left px-3 py-2 bg-gray-100 hover:bg-[#4F46E5] hover:text-white rounded-lg transition-colors text-sm font-medium disabled:opacity-50"
                         >
                           {option}
                         </button>
@@ -334,13 +334,13 @@ export default function Chatbot() {
                         onChange={(e) => setUserInput(e.target.value)}
                         onKeyPress={handleKeyPress}
                         placeholder={hasOptions ? "Please select an option above" : "Type your message..."}
-                        className="flex-1 px-4 py-3 border border-gray-300 rounded-full focus:outline-none focus:ring-2 focus:ring-[#003366] text-sm disabled:bg-gray-100 disabled:cursor-not-allowed"
+                        className="flex-1 px-4 py-3 border border-gray-300 rounded-full focus:outline-none focus:ring-2 focus:ring-[#4F46E5] text-sm disabled:bg-gray-100 disabled:cursor-not-allowed"
                         disabled={isSubmitting || hasOptions}
                       />
                       <button
                         onClick={() => handleSendMessage()}
                         disabled={!userInput.trim() || isSubmitting || hasOptions}
-                        className="bg-[#003366] text-white p-3 rounded-full hover:bg-[#004488] transition-colors disabled:opacity-50 disabled:cursor-not-allowed"
+                        className="bg-[#4F46E5] text-white p-3 rounded-full hover:bg-[#4338CA] transition-colors disabled:opacity-50 disabled:cursor-not-allowed"
                         aria-label="Send message"
                       >
                         <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -362,7 +362,7 @@ export default function Chatbot() {
             <div className="p-4 bg-white border-t border-gray-200">
               <button
                 onClick={resetChat}
-                className="w-full bg-[#003366] text-white py-3 rounded-full hover:bg-[#004488] transition-colors font-medium"
+                className="w-full bg-[#4F46E5] text-white py-3 rounded-full hover:bg-[#4338CA] transition-colors font-medium"
               >
                 Start New Conversation
               </button>
