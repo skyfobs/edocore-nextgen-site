@@ -5,6 +5,9 @@ import Image from 'next/image';
 export const metadata: Metadata = {
   title: 'Study Abroad Programs - EduCore Institute',
   description: 'Explore international study opportunities and study abroad programs offered by EduCore Institute.',
+  alternates: {
+    canonical: '/study-abroad',
+  },
 };
 
 export default function StudyAbroadPage() {

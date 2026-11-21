@@ -4,6 +4,9 @@ import Link from 'next/link';
 export const metadata: Metadata = {
   title: 'About Us - EduCore NextGen Institute',
   description: 'Learn about EduCore NextGen Institute, our mission, vision, and commitment to providing world-class professional training programs.',
+  alternates: {
+    canonical: '/about',
+  },
 };
 
 export default function AboutPage() {

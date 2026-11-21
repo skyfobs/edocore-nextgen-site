@@ -1,0 +1,560 @@
+{
+  "app/about/page.tsx": {
+    "mtime": 1793907346.752832,
+    "seen": 1795280651.4930887,
+    "ast_hash": "2ba051fce7743e04b3cd40924f4705be",
+    "semantic_hash": "2ba051fce7743e04b3cd40924f4705be"
+  },
+  "app/api/contact/route.ts": {
+    "mtime": 1791464994.4569306,
+    "seen": 1795280651.4930954,
+    "ast_hash": "976eac08cff47bf9f2ab0dcfd10291c7",
+    "semantic_hash": "976eac08cff47bf9f2ab0dcfd10291c7"
+  },
+  "app/api/health/route.ts": {
+    "mtime": 1791464994.4569306,
+    "seen": 1795280651.493098,
+    "ast_hash": "8723b6f0cae743d0857abcc566960556",
+    "semantic_hash": "8723b6f0cae743d0857abcc566960556"
+  },
+  "app/contact/page.tsx": {
+    "mtime": 1793907346.7529743,
+    "seen": 1795280651.4930997,
+    "ast_hash": "73fd567995c112ee7cd0b8cb51581eea",
+    "semantic_hash": "73fd567995c112ee7cd0b8cb51581eea"
+  },
+  "app/courses/ai-consultancy/page.tsx": {
+    "mtime": 1793907346.752987,
+    "seen": 1795280651.4931014,
+    "ast_hash": "6336eaa2e33f825105fe452c33aa4ed3",
+    "semantic_hash": "6336eaa2e33f825105fe452c33aa4ed3"
+  },
+  "app/courses/cloud-consultancy/page.tsx": {
+    "mtime": 1793907346.7532477,
+    "seen": 1795280651.4931023,
+    "ast_hash": "4297e3d4d42651047f63bb0ed98e4896",
+    "semantic_hash": "4297e3d4d42651047f63bb0ed98e4896"
+  },
+  "app/courses/finance-management/page.tsx": {
+    "mtime": 1793907346.7533464,
+    "seen": 1795280651.4931035,
+    "ast_hash": "b26479225a6c7941ff87982d3fc312cd",
+    "semantic_hash": "b26479225a6c7941ff87982d3fc312cd"
+  },
+  "app/courses/german-language/page.tsx": {
+    "mtime": 1793907346.7534573,
+    "seen": 1795280651.4931047,
+    "ast_hash": "92307a928bb6f4eb06d570afaa284553",
+    "semantic_hash": "92307a928bb6f4eb06d570afaa284553"
+  },
+  "app/courses/health-safety/page.tsx": {
+    "mtime": 1793907346.7535667,
+    "seen": 1795280651.4931056,
+    "ast_hash": "9c294993a3e7d9d0704df2a77858d3c2",
+    "semantic_hash": "9c294993a3e7d9d0704df2a77858d3c2"
+  },
+  "app/courses/multimedia/page.tsx": {
+    "mtime": 1793907346.7536988,
+    "seen": 1795280651.4931066,
+    "ast_hash": "c27d57df5745617c02a5db53fa6814f5",
+    "semantic_hash": "c27d57df5745617c02a5db53fa6814f5"
+  },
+  "app/layout.tsx": {
+    "mtime": 1793907855.1747386,
+    "seen": 1795280651.4931076,
+    "ast_hash": "4de19ba0aea3a125232ecb05c5b8d135",
+    "semantic_hash": "4de19ba0aea3a125232ecb05c5b8d135"
+  },
+  "app/page.tsx": {
+    "mtime": 1793907702.9635882,
+    "seen": 1795280651.4931087,
+    "ast_hash": "1745bbc39baa09c6949043fd032c39b2",
+    "semantic_hash": "1745bbc39baa09c6949043fd032c39b2"
+  },
+  "app/partners/page.tsx": {
+    "mtime": 1793907677.645494,
+    "seen": 1795280651.4931095,
+    "ast_hash": "a90234d25e1dcf56d54ceaf5aff0416c",
+    "semantic_hash": "a90234d25e1dcf56d54ceaf5aff0416c"
+  },
+  "app/resources/blog/page.tsx": {
+    "mtime": 1793907346.754147,
+    "seen": 1795280651.4931104,
+    "ast_hash": "251e09f8e34a49516c2cd75db1eea146",
+    "semantic_hash": "251e09f8e34a49516c2cd75db1eea146"
+  },
+  "app/resources/case-study/page.tsx": {
+    "mtime": 1793907346.7542071,
+    "seen": 1795280651.4931114,
+    "ast_hash": "6608c02d94a71e0f1cc751c4db791bb8",
+    "semantic_hash": "6608c02d94a71e0f1cc751c4db791bb8"
+  },
+  "app/study-abroad/page.tsx": {
+    "mtime": 1793907346.754287,
+    "seen": 1795280651.4931123,
+    "ast_hash": "03c8c7f3d76db12bcce1eb63c2e49f63",
+    "semantic_hash": "03c8c7f3d76db12bcce1eb63c2e49f63"
+  },
+  "components/Chatbot.tsx": {
+    "mtime": 1793907346.7543664,
+    "seen": 1795280651.493113,
+    "ast_hash": "e25f49d34b913333f2c4b1e6a2ab51fa",
+    "semantic_hash": "e25f49d34b913333f2c4b1e6a2ab51fa"
+  },
+  "components/CourseTemplate.tsx": {
+    "mtime": 1793907346.7544143,
+    "seen": 1795280651.493114,
+    "ast_hash": "0e648e4f23511fb5a94ae1ffdefeb91b",
+    "semantic_hash": "0e648e4f23511fb5a94ae1ffdefeb91b"
+  },
+  "components/Footer.tsx": {
+    "mtime": 1793907346.7544718,
+    "seen": 1795280651.493115,
+    "ast_hash": "6836e4946df2c1c87179063b9d8d83c0",
+    "semantic_hash": "6836e4946df2c1c87179063b9d8d83c0"
+  },
+  "components/Header.tsx": {
+    "mtime": 1793907555.6042707,
+    "seen": 1795280651.493116,
+    "ast_hash": "5c355300cb70058d0d4ac8e5da2c0239",
+    "semantic_hash": "5c355300cb70058d0d4ac8e5da2c0239"
+  },
+  "components/ImageSlider.tsx": {
+    "mtime": 1793907703.2766256,
+    "seen": 1795280651.4931166,
+    "ast_hash": "88ca8713db706e1f3b21140ecaff7cb2",
+    "semantic_hash": "88ca8713db706e1f3b21140ecaff7cb2"
+  },
+  "components/SmoothScroll.tsx": {
+    "mtime": 1793907852.3177357,
+    "seen": 1795280651.4931173,
+    "ast_hash": "4ebda21bd7828a7f6d9608572ac96151",
+    "semantic_hash": "4ebda21bd7828a7f6d9608572ac96151"
+  },
+  "config/contact.ts": {
+    "mtime": 1793907353.2786915,
+    "seen": 1795280651.493119,
+    "ast_hash": "45b6c579d1e10edfc4b635708f30fe8f",
+    "semantic_hash": "45b6c579d1e10edfc4b635708f30fe8f"
+  },
+  "docker-start.sh": {
+    "mtime": 1791464994.4620981,
+    "seen": 1795280651.4931197,
+    "ast_hash": "9c21e1dd7c75f6656179c1a76211c9b5",
+    "semantic_hash": "9c21e1dd7c75f6656179c1a76211c9b5"
+  },
+  "eslint.config.mjs": {
+    "mtime": 1791464994.4620981,
+    "seen": 1795280651.4931204,
+    "ast_hash": "dfa1f5f6a7037bf39dc510f30b180002",
+    "semantic_hash": "dfa1f5f6a7037bf39dc510f30b180002"
+  },
+  "fix-permissions.sh": {
+    "mtime": 1791464994.4620981,
+    "seen": 1795280651.4931214,
+    "ast_hash": "ea5cb6e105b726ebe406022c1790de35",
+    "semantic_hash": "ea5cb6e105b726ebe406022c1790de35"
+  },
+  "init-letsencrypt.sh": {
+    "mtime": 1791464994.4620981,
+    "seen": 1795280651.4931223,
+    "ast_hash": "179835e93225fd4987684c5586102984",
+    "semantic_hash": "179835e93225fd4987684c5586102984"
+  },
+  "lib/db.ts": {
+    "mtime": 1791464994.4630983,
+    "seen": 1795280651.4931233,
+    "ast_hash": "c870a2bb8aed9127c682dfd176de022e",
+    "semantic_hash": "c870a2bb8aed9127c682dfd176de022e"
+  },
+  "lib/ip-debug.ts": {
+    "mtime": 1791464994.4637613,
+    "seen": 1795280651.4931242,
+    "ast_hash": "36d3fe1c4474ba5139a81d6a0b9de196",
+    "semantic_hash": "36d3fe1c4474ba5139a81d6a0b9de196"
+  },
+  "lib/ratelimit.ts": {
+    "mtime": 1791464994.4637613,
+    "seen": 1795280651.4931252,
+    "ast_hash": "64db0267074a1e99655c2ed076ab314b",
+    "semantic_hash": "64db0267074a1e99655c2ed076ab314b"
+  },
+  "lib/telegram.ts": {
+    "mtime": 1791464994.4637613,
+    "seen": 1795280651.493126,
+    "ast_hash": "58cafa539a4f175b0052b9279feee494",
+    "semantic_hash": "58cafa539a4f175b0052b9279feee494"
+  },
+  "next.config.ts": {
+    "mtime": 1795280351.6514204,
+    "seen": 1795280651.4931269,
+    "ast_hash": "006b5ef4dfc0b26efdbbd61d4a47ea4a",
+    "semantic_hash": "006b5ef4dfc0b26efdbbd61d4a47ea4a"
+  },
+  "package.json": {
+    "mtime": 1795279937.6678302,
+    "seen": 1795280651.4931276,
+    "ast_hash": "738c46cbc95aa8e37fddb8eea465a6c4",
+    "semantic_hash": "738c46cbc95aa8e37fddb8eea465a6c4"
+  },
+  "postcss.config.mjs": {
+    "mtime": 1791464994.4670985,
+    "seen": 1795280651.4931285,
+    "ast_hash": "239f3ebf717465dc636818a1a619398d",
+    "semantic_hash": "239f3ebf717465dc636818a1a619398d"
+  },
+  "tsconfig.json": {
+    "mtime": 1791464994.5801053,
+    "seen": 1795280651.4931295,
+    "ast_hash": "02fc19ad21338c2ab820a70136310db4",
+    "semantic_hash": "02fc19ad21338c2ab820a70136310db4"
+  },
+  "verify-security.sh": {
+    "mtime": 1791464994.5801053,
+    "seen": 1795280651.4931302,
+    "ast_hash": "28c2eb3189d687528f88e6f1d3dfaec3",
+    "semantic_hash": "28c2eb3189d687528f88e6f1d3dfaec3"
+  },
+  "AGENTS.md": {
+    "mtime": 1791464994.4530976,
+    "seen": 1795280651.493131,
+    "ast_hash": "9e09241799026ac05be315a2f0b50055",
+    "semantic_hash": "9e09241799026ac05be315a2f0b50055"
+  },
+  "CLAUDE.md": {
+    "mtime": 1791464994.4530976,
+    "seen": 1795280651.493132,
+    "ast_hash": "5c27369b226fcf2be8a6cfe52224e767",
+    "semantic_hash": "5c27369b226fcf2be8a6cfe52224e767"
+  },
+  "CONTENT_GUIDE.md": {
+    "mtime": 1791464994.4540977,
+    "seen": 1795280651.4931328,
+    "ast_hash": "19ef34f59ba2a3da1503ad53e4af6f35",
+    "semantic_hash": "19ef34f59ba2a3da1503ad53e4af6f35"
+  },
+  "DATABASE_SETUP.md": {
+    "mtime": 1791464994.4540977,
+    "seen": 1795280651.4931338,
+    "ast_hash": "c28e1fac159afc5c0fd67e4d472ff495",
+    "semantic_hash": "c28e1fac159afc5c0fd67e4d472ff495"
+  },
+  "DOCKER_SETUP.md": {
+    "mtime": 1791464994.4540977,
+    "seen": 1795280651.4931345,
+    "ast_hash": "a53d1014336ec261a73cf6cba403b14c",
+    "semantic_hash": "a53d1014336ec261a73cf6cba403b14c"
+  },
+  "K8S_DEPLOYMENT.md": {
+    "mtime": 1791464994.4540977,
+    "seen": 1795280651.4931355,
+    "ast_hash": "4579c0757019fe15910477e3552c2499",
+    "semantic_hash": "4579c0757019fe15910477e3552c2499"
+  },
+  "NGINX_QUICK_REFERENCE.md": {
+    "mtime": 1791464994.4540977,
+    "seen": 1795280651.4931364,
+    "ast_hash": "cb68add4fa0ab3d3fa57045a0847d9c0",
+    "semantic_hash": "cb68add4fa0ab3d3fa57045a0847d9c0"
+  },
+  "NGINX_SETUP.md": {
+    "mtime": 1791464994.4550977,
+    "seen": 1795280651.493139,
+    "ast_hash": "c5e0d7d9c76c92085d3d2bc516aa2778",
+    "semantic_hash": "c5e0d7d9c76c92085d3d2bc516aa2778"
+  },
+  "PROJECT_INFO.md": {
+    "mtime": 1791464994.4550977,
+    "seen": 1795280651.4931397,
+    "ast_hash": "d52d06feed5f65fe448463c97944bea5",
+    "semantic_hash": "d52d06feed5f65fe448463c97944bea5"
+  },
+  "RATE_LIMITING.md": {
+    "mtime": 1791464994.4550977,
+    "seen": 1795280651.4931407,
+    "ast_hash": "31b0acb84023f56f6fe094f78b188f58",
+    "semantic_hash": "31b0acb84023f56f6fe094f78b188f58"
+  },
+  "README.md": {
+    "mtime": 1791464994.4550977,
+    "seen": 1795280651.4931417,
+    "ast_hash": "dae635861f1f4318689a61efcdbaae32",
+    "semantic_hash": "dae635861f1f4318689a61efcdbaae32"
+  },
+  "SECURITY_AUDIT.md": {
+    "mtime": 1791464994.4550977,
+    "seen": 1795280651.4931426,
+    "ast_hash": "905ad6ef81e5d0a3703b42e09638d46f",
+    "semantic_hash": "905ad6ef81e5d0a3703b42e09638d46f"
+  },
+  "SITEMAP.md": {
+    "mtime": 1791464994.4550977,
+    "seen": 1795280651.4931433,
+    "ast_hash": "985d642016b1e49792015ae3dacc3b5b",
+    "semantic_hash": "985d642016b1e49792015ae3dacc3b5b"
+  },
+  "TELEGRAM_SETUP.md": {
+    "mtime": 1791464994.4560978,
+    "seen": 1795280651.4931443,
+    "ast_hash": "f3ed81fe829a882f8bef83f9a20bc287",
+    "semantic_hash": "f3ed81fe829a882f8bef83f9a20bc287"
+  },
+  "TROUBLESHOOTING.md": {
+    "mtime": 1791464994.4560978,
+    "seen": 1795280651.493145,
+    "ast_hash": "289a56ef5a8a573928713ac22ef738ee",
+    "semantic_hash": "289a56ef5a8a573928713ac22ef738ee"
+  },
+  "docker-compose.nginx.yml": {
+    "mtime": 1791464994.4620981,
+    "seen": 1795280651.4931462,
+    "ast_hash": "6743038ab469c40ef5abf51326b4adf1",
+    "semantic_hash": "6743038ab469c40ef5abf51326b4adf1"
+  },
+  "docker-compose.prod.yml": {
+    "mtime": 1791464994.4620981,
+    "seen": 1795280651.493147,
+    "ast_hash": "63b2cb6d4eaedb81e47192298113fd29",
+    "semantic_hash": "63b2cb6d4eaedb81e47192298113fd29"
+  },
+  "docker-compose.yml": {
+    "mtime": 1791464994.4620981,
+    "seen": 1795280651.4931479,
+    "ast_hash": "52d885d3fb7ffcec47c06568bdd6d41c",
+    "semantic_hash": "52d885d3fb7ffcec47c06568bdd6d41c"
+  },
+  "k8s/configmap.yaml": {
+    "mtime": 1791464994.4630084,
+    "seen": 1795280651.4931486,
+    "ast_hash": "5e8ad05e7146e00d1b1f410eff50254c",
+    "semantic_hash": "5e8ad05e7146e00d1b1f410eff50254c"
+  },
+  "k8s/educorenextgen-site-full.yaml": {
+    "mtime": 1793907353.2790148,
+    "seen": 1795280651.4931498,
+    "ast_hash": "25cbb117c07ebc6e4afd099f5f2f9f01",
+    "semantic_hash": "25cbb117c07ebc6e4afd099f5f2f9f01"
+  },
+  "k8s/hpa.yaml": {
+    "mtime": 1791464994.4630983,
+    "seen": 1795280651.4931505,
+    "ast_hash": "0ada03a30aea5656f6f50ca0999068a4",
+    "semantic_hash": "0ada03a30aea5656f6f50ca0999068a4"
+  },
+  "k8s/ingress.yaml": {
+    "mtime": 1791464994.4630983,
+    "seen": 1795280651.4931514,
+    "ast_hash": "de4ab1ebf8680d105f93fe2e62e5384e",
+    "semantic_hash": "de4ab1ebf8680d105f93fe2e62e5384e"
+  },
+  "k8s/service-headless.yaml": {
+    "mtime": 1791464994.4630983,
+    "seen": 1795280651.4931526,
+    "ast_hash": "fae6c971aa15ee9f6e922c7134f2d90a",
+    "semantic_hash": "fae6c971aa15ee9f6e922c7134f2d90a"
+  },
+  "k8s/service.yaml": {
+    "mtime": 1791464994.4630983,
+    "seen": 1795280651.4931533,
+    "ast_hash": "2a3e8c57cf2141d044d673483efff3fa",
+    "semantic_hash": "2a3e8c57cf2141d044d673483efff3fa"
+  },
+  "k8s/statefulset.yaml": {
+    "mtime": 1791464994.4630983,
+    "seen": 1795280651.493154,
+    "ast_hash": "d5c63d4a1b5829ab92242fe2582b28e9",
+    "semantic_hash": "d5c63d4a1b5829ab92242fe2582b28e9"
+  },
+  "nginx/README.md": {
+    "mtime": 1791464994.4637613,
+    "seen": 1795280651.493155,
+    "ast_hash": "6a93cbe5d7402ab0d18c6af1549f28c6",
+    "semantic_hash": "6a93cbe5d7402ab0d18c6af1549f28c6"
+  },
+  "public/blog/ai-blog.jpg": {
+    "mtime": 1791464994.475099,
+    "seen": 1795280651.493156,
+    "ast_hash": "68d0f38e53206fb587b083d5b6dd304a",
+    "semantic_hash": "68d0f38e53206fb587b083d5b6dd304a"
+  },
+  "public/blog/cloud-blog.jpg": {
+    "mtime": 1791464994.4820995,
+    "seen": 1795280651.4931567,
+    "ast_hash": "bcc0a82278b421c39806fbe98aba504c",
+    "semantic_hash": "bcc0a82278b421c39806fbe98aba504c"
+  },
+  "public/blog/finance-blog.jpg": {
+    "mtime": 1791464994.4870996,
+    "seen": 1795280651.4931576,
+    "ast_hash": "10477aff479120029de1c58b121dd6ca",
+    "semantic_hash": "10477aff479120029de1c58b121dd6ca"
+  },
+  "public/blog/german-blog.jpg": {
+    "mtime": 1791464994.4971004,
+    "seen": 1795280651.4931583,
+    "ast_hash": "20826cb63a1886f072ee20fc382f9914",
+    "semantic_hash": "20826cb63a1886f072ee20fc382f9914"
+  },
+  "public/blog/health-safety-blog.jpg": {
+    "mtime": 1791464994.5091012,
+    "seen": 1795280651.4931595,
+    "ast_hash": "e434f65e16373ca845cdbe02db60a8fe",
+    "semantic_hash": "e434f65e16373ca845cdbe02db60a8fe"
+  },
+  "public/blog/multimedia-blog.jpg": {
+    "mtime": 1791464994.5171015,
+    "seen": 1795280651.4931602,
+    "ast_hash": "402f46a69715030af7a10f2e74415bbb",
+    "semantic_hash": "402f46a69715030af7a10f2e74415bbb"
+  },
+  "public/case-studies/ai-case-study.jpg": {
+    "mtime": 1791464994.5231018,
+    "seen": 1795280651.4931612,
+    "ast_hash": "08c39c38f7d022082060d07e81e03a7c",
+    "semantic_hash": "08c39c38f7d022082060d07e81e03a7c"
+  },
+  "public/case-studies/cloud-case-study.jpg": {
+    "mtime": 1791464994.525102,
+    "seen": 1795280651.493162,
+    "ast_hash": "0eb5b1f72b60195c32c71d73e973474d",
+    "semantic_hash": "0eb5b1f72b60195c32c71d73e973474d"
+  },
+  "public/case-studies/health-safety-case-study.jpg": {
+    "mtime": 1791464994.5481033,
+    "seen": 1795280651.493163,
+    "ast_hash": "8b85a2b48476e16ba12c6be611718141",
+    "semantic_hash": "8b85a2b48476e16ba12c6be611718141"
+  },
+  "public/countries/australia.jpg": {
+    "mtime": 1791464994.5511036,
+    "seen": 1795280651.493164,
+    "ast_hash": "7bcad5372633532f21349f4d06707027",
+    "semantic_hash": "7bcad5372633532f21349f4d06707027"
+  },
+  "public/countries/austria.jpg": {
+    "mtime": 1791464994.5571039,
+    "seen": 1795280651.4931648,
+    "ast_hash": "5af01b8bab5f125269477a4dd7b9ca95",
+    "semantic_hash": "5af01b8bab5f125269477a4dd7b9ca95"
+  },
+  "public/countries/germany.jpg": {
+    "mtime": 1791464994.5621042,
+    "seen": 1795280651.4931657,
+    "ast_hash": "85e012e96f82cf556b4ff6a7604a4025",
+    "semantic_hash": "85e012e96f82cf556b4ff6a7604a4025"
+  },
+  "public/countries/uk.jpg": {
+    "mtime": 1791464994.5681045,
+    "seen": 1795280651.4931667,
+    "ast_hash": "9b52e562cb955772e57975e4d6d2c2cc",
+    "semantic_hash": "9b52e562cb955772e57975e4d6d2c2cc"
+  },
+  "public/course-ai.jpg": {
+    "mtime": 1791464994.5681045,
+    "seen": 1795280651.4931676,
+    "ast_hash": "4f41f4f71950daae9d0cbf8cefa7e0a0",
+    "semantic_hash": "4f41f4f71950daae9d0cbf8cefa7e0a0"
+  },
+  "public/course-cloud.jpg": {
+    "mtime": 1791464994.5691047,
+    "seen": 1795280651.4931684,
+    "ast_hash": "7960776cb465e32d6b77f9868e5b5a21",
+    "semantic_hash": "7960776cb465e32d6b77f9868e5b5a21"
+  },
+  "public/course-finance.jpg": {
+    "mtime": 1791464994.5691047,
+    "seen": 1795280651.493169,
+    "ast_hash": "5d96ba936aabcddd8d6f18d22972ee83",
+    "semantic_hash": "5d96ba936aabcddd8d6f18d22972ee83"
+  },
+  "public/course-german.jpg": {
+    "mtime": 1791464994.5691047,
+    "seen": 1795280651.4931703,
+    "ast_hash": "0faa2c7e4a3fbbfe2ade057f6c595389",
+    "semantic_hash": "0faa2c7e4a3fbbfe2ade057f6c595389"
+  },
+  "public/course-health.jpg": {
+    "mtime": 1791464994.5691047,
+    "seen": 1795280651.493171,
+    "ast_hash": "ecdbeb8a12dafe949cd05488d1f91e50",
+    "semantic_hash": "ecdbeb8a12dafe949cd05488d1f91e50"
+  },
+  "public/course-multimedia.jpg": {
+    "mtime": 1791464994.5701048,
+    "seen": 1795280651.493172,
+    "ast_hash": "1de3fa1f3b25437ec9dca41e8e444984",
+    "semantic_hash": "1de3fa1f3b25437ec9dca41e8e444984"
+  },
+  "public/educore-logo.png": {
+    "mtime": 1793907353.2808492,
+    "seen": 1795280651.493173,
+    "ast_hash": "9510870f0271728764a1de51ee504a62",
+    "semantic_hash": "9510870f0271728764a1de51ee504a62"
+  },
+  "public/file.svg": {
+    "mtime": 1791464994.5701048,
+    "seen": 1795280651.4931738,
+    "ast_hash": "d09f95206c3fa0bb9bd9fefabfd0ea71",
+    "semantic_hash": "d09f95206c3fa0bb9bd9fefabfd0ea71"
+  },
+  "public/globe.svg": {
+    "mtime": 1791464994.5701048,
+    "seen": 1795280651.4931746,
+    "ast_hash": "2aaafa6a49b6563925fe440891e32717",
+    "semantic_hash": "2aaafa6a49b6563925fe440891e32717"
+  },
+  "public/journey-hero.jpg": {
+    "mtime": 1791464994.5701048,
+    "seen": 1795280651.4931755,
+    "ast_hash": "20c12a26068df1928bf996dd46ed2ebd",
+    "semantic_hash": "20c12a26068df1928bf996dd46ed2ebd"
+  },
+  "public/next.svg": {
+    "mtime": 1791464994.5701048,
+    "seen": 1795280651.4931762,
+    "ast_hash": "8e061864f388b47f33a1c3780831193e",
+    "semantic_hash": "8e061864f388b47f33a1c3780831193e"
+  },
+  "public/partners/german-cafe-academy-logo.png": {
+    "mtime": 1791464994.5701048,
+    "seen": 1795280651.4931781,
+    "ast_hash": "15e98eafc67127c7492f950d9e36519d",
+    "semantic_hash": "15e98eafc67127c7492f950d9e36519d"
+  },
+  "public/slider-1.jpg": {
+    "mtime": 1791464994.5711048,
+    "seen": 1795280651.493179,
+    "ast_hash": "481517c0fa081116604015dfeaa67543",
+    "semantic_hash": "481517c0fa081116604015dfeaa67543"
+  },
+  "public/slider-2.jpg": {
+    "mtime": 1791464994.5711048,
+    "seen": 1795280651.4931798,
+    "ast_hash": "1c32c355c9007c8f14a8e40296e1838f",
+    "semantic_hash": "1c32c355c9007c8f14a8e40296e1838f"
+  },
+  "public/slider-3.jpg": {
+    "mtime": 1791464994.5711048,
+    "seen": 1795280651.493181,
+    "ast_hash": "a10cd8454350f6fb4aef1d003f1982f7",
+    "semantic_hash": "a10cd8454350f6fb4aef1d003f1982f7"
+  },
+  "public/vercel.svg": {
+    "mtime": 1791464994.5711048,
+    "seen": 1795280651.4931817,
+    "ast_hash": "c0af2f507b369b085b35ef4bbe3bcf1e",
+    "semantic_hash": "c0af2f507b369b085b35ef4bbe3bcf1e"
+  },
+  "public/welcome-image.jpg": {
+    "mtime": 1791464994.5801053,
+    "seen": 1795280651.4931827,
+    "ast_hash": "1ea4ea318788fde86b00597bc0888724",
+    "semantic_hash": "1ea4ea318788fde86b00597bc0888724"
+  },
+  "public/window.svg": {
+    "mtime": 1791464994.5801053,
+    "seen": 1795280651.4931834,
+    "ast_hash": "a2760511c65806022ad20adf74370ff3",
+    "semantic_hash": "a2760511c65806022ad20adf74370ff3"
+  }
+}

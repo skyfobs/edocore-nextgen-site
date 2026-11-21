@@ -107,8 +107,8 @@ export default function Home() {
                 src="/welcome-image.jpg"
                 alt="EduCore Institute campus life"
                 fill
+                sizes="(max-width: 1024px) 100vw, 50vw"
                 className="object-cover"
-                unoptimized
               />
             </div>
             <div>
@@ -288,10 +288,9 @@ function CourseCard({ title, description, link, category, image }: { title: stri
         <Image
           src={image}
           alt={title}
-          width={400}
-          height={208}
-          className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
-          unoptimized
+          fill
+          sizes="(max-width: 768px) 100vw, (max-width: 1024px) 50vw, 33vw"
+          className="object-cover group-hover:scale-105 transition-transform duration-500"
         />
         <span className="absolute top-4 left-4 bg-white/90 backdrop-blur text-[#4F46E5] text-xs font-bold px-3 py-1.5 rounded-full uppercase tracking-wide">
           {category}

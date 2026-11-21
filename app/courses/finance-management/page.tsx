@@ -1,14 +1,19 @@
+import JsonLd from '@/components/JsonLd';
 import type { Metadata } from 'next';
 import Link from 'next/link';
 
 export const metadata: Metadata = {
   title: 'Finance & Management Courses - EduCore Institute',
   description: 'Comprehensive finance and management courses designed to enhance your business acumen and financial expertise.',
+  alternates: {
+    canonical: '/courses/finance-management',
+  },
 };
 
 export default function FinanceManagementPage() {
   return (
     <div className="py-16">
+      <JsonLd data={{"@context": "https://schema.org", "@type": "Course", "name": "Finance & Management Course", "description": "Comprehensive finance and management courses designed to enhance your business acumen and financial expertise.", "url": "https://educorenextgen.com/courses/finance-management", "provider": {"@type": "EducationalOrganization", "name": "EduCore NextGen Institute", "sameAs": "https://educorenextgen.com"}}} />
       <div className="container mx-auto px-4">
         <h1 className="text-5xl font-bold text-center mb-8 text-[#4F46E5]">
           Finance & Management

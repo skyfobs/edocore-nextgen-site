@@ -5,6 +5,9 @@ import Image from 'next/image';
 export const metadata: Metadata = {
   title: 'Blog - EduCore Institute',
   description: 'Read our latest articles, insights, and updates on education, training, and career development.',
+  alternates: {
+    canonical: '/resources/blog',
+  },
 };
 
 export default function BlogPage() {

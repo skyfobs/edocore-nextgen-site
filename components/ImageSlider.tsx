@@ -59,9 +59,9 @@ export default function ImageSlider() {
             src={slide.image}
             alt=""
             fill
+            sizes="100vw"
             className="object-cover"
             priority={index === 0}
-            unoptimized
           />
           <div className="absolute inset-0 bg-gradient-to-r from-[#1E1B4B]/90 via-[#1E1B4B]/60 to-transparent" />
           <div className="absolute inset-0 flex items-center">
@@ -70,7 +70,11 @@ export default function ImageSlider() {
                 <span className="inline-block bg-[#EA580C] text-white text-xs font-bold uppercase tracking-widest px-4 py-1.5 rounded-full mb-6">
                   EduCore Institute
                 </span>
-                <h1 className="text-4xl md:text-6xl font-bold mb-4 leading-tight">{slide.title}</h1>
+                {index === 0 ? (
+                  <h1 className="text-4xl md:text-6xl font-bold mb-4 leading-tight">{slide.title}</h1>
+                ) : (
+                  <h2 className="text-4xl md:text-6xl font-bold mb-4 leading-tight">{slide.title}</h2>
+                )}
                 <p className="text-lg md:text-2xl text-indigo-100">{slide.description}</p>
                 <div className="mt-8 flex flex-wrap gap-4">
                   <Link

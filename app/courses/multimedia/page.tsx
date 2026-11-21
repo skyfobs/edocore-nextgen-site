@@ -1,14 +1,19 @@
+import JsonLd from '@/components/JsonLd';
 import type { Metadata } from 'next';
 import Link from 'next/link';
 
 export const metadata: Metadata = {
   title: 'Multimedia Courses - EduCore Institute',
   description: 'Creative multimedia design and production training courses.',
+  alternates: {
+    canonical: '/courses/multimedia',
+  },
 };
 
 export default function MultimediaPage() {
   return (
     <div className="py-16">
+      <JsonLd data={{"@context": "https://schema.org", "@type": "Course", "name": "Multimedia Course", "description": "Creative multimedia design and production training courses.", "url": "https://educorenextgen.com/courses/multimedia", "provider": {"@type": "EducationalOrganization", "name": "EduCore NextGen Institute", "sameAs": "https://educorenextgen.com"}}} />
       <div className="container mx-auto px-4">
         <h1 className="text-5xl font-bold text-center mb-8 text-[#4F46E5]">
           Multimedia

@@ -1,14 +1,19 @@
+import JsonLd from '@/components/JsonLd';
 import type { Metadata } from 'next';
 import Link from 'next/link';
 
 export const metadata: Metadata = {
   title: 'Health & Safety Training Courses - EduCore Institute',
   description: 'Professional health and safety training courses and certification programs.',
+  alternates: {
+    canonical: '/courses/health-safety',
+  },
 };
 
 export default function HealthSafetyPage() {
   return (
     <div className="py-16">
+      <JsonLd data={{"@context": "https://schema.org", "@type": "Course", "name": "Health & Safety Training Course", "description": "Professional health and safety training courses and certification programs.", "url": "https://educorenextgen.com/courses/health-safety", "provider": {"@type": "EducationalOrganization", "name": "EduCore NextGen Institute", "sameAs": "https://educorenextgen.com"}}} />
       <div className="container mx-auto px-4">
         <h1 className="text-5xl font-bold text-center mb-8 text-[#4F46E5]">
           Health & Safety Training

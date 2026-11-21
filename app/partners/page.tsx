@@ -5,6 +5,9 @@ import Image from 'next/image';
 export const metadata: Metadata = {
   title: 'Our Partners - EduCore NextGen Institute',
   description: 'Discover our trusted academic and training partners who help us deliver world-class education and expand student opportunities globally.',
+  alternates: {
+    canonical: '/partners',
+  },
 };
 
 export default function PartnersPage() {
@@ -51,6 +54,7 @@ export default function PartnersPage() {
                     src="/partners/german-cafe-academy-logo.png" 
                     alt="German Cafe Academy Logo" 
                     fill
+                    sizes="(max-width: 768px) 160px, 192px"
                     className="object-contain"
                   />
                 </div>

@@ -1,14 +1,19 @@
+import JsonLd from '@/components/JsonLd';
 import type { Metadata } from 'next';
 import Link from 'next/link';
 
 export const metadata: Metadata = {
   title: 'German Language Courses - EduCore Institute',
   description: 'Learn German from beginner to advanced levels with certified instructors.',
+  alternates: {
+    canonical: '/courses/german-language',
+  },
 };
 
 export default function GermanLanguagePage() {
   return (
     <div className="py-16">
+      <JsonLd data={{"@context": "https://schema.org", "@type": "Course", "name": "German Language Course", "description": "Learn German from beginner to advanced levels with certified instructors.", "url": "https://educorenextgen.com/courses/german-language", "provider": {"@type": "EducationalOrganization", "name": "EduCore NextGen Institute", "sameAs": "https://educorenextgen.com"}}} />
       <div className="container mx-auto px-4">
         <h1 className="text-5xl font-bold text-center mb-8 text-[#4F46E5]">
           German Language

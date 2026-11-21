@@ -5,6 +5,9 @@ import Image from 'next/image';
 export const metadata: Metadata = {
   title: 'Case Studies - EduCore Institute',
   description: 'Explore success stories and case studies from our students and partners.',
+  alternates: {
+    canonical: '/resources/case-study',
+  },
 };
 
 export default function CaseStudyPage() {

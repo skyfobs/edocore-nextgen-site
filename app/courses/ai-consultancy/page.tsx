@@ -1,14 +1,19 @@
+import JsonLd from '@/components/JsonLd';
 import type { Metadata } from 'next';
 import Link from 'next/link';
 
 export const metadata: Metadata = {
   title: 'AI Consultancy Courses - EduCore Institute',
   description: 'Expert training in artificial intelligence, machine learning, and AI consultancy services.',
+  alternates: {
+    canonical: '/courses/ai-consultancy',
+  },
 };
 
 export default function AIConsultancyPage() {
   return (
     <div className="py-16">
+      <JsonLd data={{"@context": "https://schema.org", "@type": "Course", "name": "AI Consultancy Course", "description": "Expert training in artificial intelligence, machine learning, and AI consultancy services.", "url": "https://educorenextgen.com/courses/ai-consultancy", "provider": {"@type": "EducationalOrganization", "name": "EduCore NextGen Institute", "sameAs": "https://educorenextgen.com"}}} />
       <div className="container mx-auto px-4">
         <h1 className="text-5xl font-bold text-center mb-8 text-[#4F46E5]">
           AI Consultancy
