@@ -135,14 +135,16 @@ spec:
                 secretKeyRef:
                   name: educorenextgen-website-secrets
                   key: TELEGRAM_CHAT_ID
+            - name: NODE_OPTIONS
+              value: "--max-old-space-size=512"
           
           # Resource limits
           resources:
             requests:
-              memory: "256Mi"
+              memory: "384Mi"
               cpu: "250m"
             limits:
-              memory: "512Mi"
+              memory: "1Gi"
               cpu: "500m"
           
           # Liveness probe
